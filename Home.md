@@ -6,4 +6,4 @@ Welcome to the power_tracer_wpf wiki!
 * https://codereview.stackexchange.com/questions/28609/when-one-property-is-calculated-from-another - calculate one property from another in a class
 
 ## Todos
-* Bind power line color
+* Bind power line color --done
