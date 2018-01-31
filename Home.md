@@ -6,7 +6,7 @@ Welcome to the power_tracer_wpf wiki!
 * https://codereview.stackexchange.com/questions/28609/when-one-property-is-calculated-from-another - calculate one property from another in a class
 * Material design icons for wpf - https://materialdesignicons.com/ ; https://dragablz.net/2016/01/18/icon-pack-material-design-in-xaml-1-4/
 * Windows icon size guide - https://www.creativefreedom.co.uk/icon-designers-blog/windows-7-icon-sizes/
-* Setting styles in wpf
+* Setting styles in wpf - http://www.wpf-tutorial.com/styles/using-styles/
 
 ## Todos
 * Bind power line color --done
