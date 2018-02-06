@@ -1,1 +1,1 @@
-![Application Architecture](https://github.com/POSOCO/power_tracer_wpf/raw/modular_approach/img/architecture.jpg)
+![Application Architecture](https://github.com/POSOCO/power_tracer_wpf/raw/master/img/architecture.jpg)
