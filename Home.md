@@ -7,6 +7,8 @@ Welcome to the power_tracer_wpf wiki!
 * Material design icons for wpf - https://materialdesignicons.com/ ; https://dragablz.net/2016/01/18/icon-pack-material-design-in-xaml-1-4/
 * Windows icon size guide - https://www.creativefreedom.co.uk/icon-designers-blog/windows-7-icon-sizes/
 * Setting styles in wpf - http://www.wpf-tutorial.com/styles/using-styles/
+* C# regex https://msdn.microsoft.com/en-us/library/system.text.regularexpressions.regex(v=vs.110).aspx
+* regex javascript https://www.w3schools.com/jsref/jsref_obj_regexp.asp
 
 ## Todos
 * Bind power line color --done
