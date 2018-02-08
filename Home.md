@@ -10,6 +10,7 @@ Welcome to the power_tracer_wpf wiki!
 * C# regex https://msdn.microsoft.com/en-us/library/system.text.regularexpressions.regex(v=vs.110).aspx
 * regex javascript https://www.w3schools.com/jsref/jsref_obj_regexp.asp
 * Dynamic objects in C# using ExpandoObjects - http://www.sullinger.us/blog/2014/1/6/create-objects-dynamically-in-c
+* C# pass by reference - https://stackoverflow.com/questions/8708632/passing-objects-by-reference-or-value-in-c-sharp
 
 ## Todos
 * Bind power line color --done
