@@ -9,6 +9,7 @@ Welcome to the power_tracer_wpf wiki!
 * Setting styles in wpf - http://www.wpf-tutorial.com/styles/using-styles/
 * C# regex https://msdn.microsoft.com/en-us/library/system.text.regularexpressions.regex(v=vs.110).aspx
 * regex javascript https://www.w3schools.com/jsref/jsref_obj_regexp.asp
+* Dynamic objects in C# using ExpandoObjects
 
 ## Todos
 * Bind power line color --done
