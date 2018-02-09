@@ -14,3 +14,4 @@ Welcome to the power_tracer_wpf wiki!
 
 ## Todos
 * Bind power line color --done
+* Create a new window for ddl parsing UI, ddl to json export feature and layer level selection for export feature
