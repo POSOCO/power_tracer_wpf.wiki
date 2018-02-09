@@ -11,7 +11,8 @@ Welcome to the power_tracer_wpf wiki!
 * regex javascript https://www.w3schools.com/jsref/jsref_obj_regexp.asp
 * Dynamic objects in C# using ExpandoObjects - http://www.sullinger.us/blog/2014/1/6/create-objects-dynamically-in-c
 * C# pass by reference - https://stackoverflow.com/questions/8708632/passing-objects-by-reference-or-value-in-c-sharp
-* Tree View in WPF -- https://www.codeproject.com/Articles/124644/Basic-Understanding-of-Tree-View-in-WPF
+* Emulating a console in wpf - https://stackoverflow.com/questions/14948171/how-to-emulate-a-console-in-wpf
+* Tree View in WPF - https://www.codeproject.com/Articles/124644/Basic-Understanding-of-Tree-View-in-WPF
 
 ## Todos
 * Bind power line color --done
